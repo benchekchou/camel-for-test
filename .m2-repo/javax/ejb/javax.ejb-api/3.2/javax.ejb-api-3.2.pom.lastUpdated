@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Aug 19 10:38:40 WEST 2025
+@default-central-https\://repo.maven.apache.org/maven2/.lastUpdated=1755596320205
+https\://repo.maven.apache.org/maven2/.error=Could not transfer artifact javax.ejb\:javax.ejb-api\:pom\:3.2 from/to central (https\://repo.maven.apache.org/maven2)\: repo.maven.apache.org

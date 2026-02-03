@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Tue Aug 19 10:38:40 WEST 2025
+@default-central-https\://repo.maven.apache.org/maven2/.lastUpdated=1755596320216
+https\://repo.maven.apache.org/maven2/.error=Could not transfer artifact com.itextpdf\:itext7-core\:pom\:7.1.15 from/to central (https\://repo.maven.apache.org/maven2)\: repo.maven.apache.org

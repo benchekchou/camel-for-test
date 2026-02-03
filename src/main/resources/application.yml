@@ -1,0 +1,21 @@
+server:
+  port: 8080
+
+app:
+  input-dir: input
+  output-dir: output
+
+
+camel:
+  springboot:
+    main-run-controller: true
+
+org:
+  jobrunr:
+    background-job-server:
+      enabled: true
+    dashboard:
+      enabled: true
+      port: 8081
+    jobs:
+      default-number-of-retries: 0
